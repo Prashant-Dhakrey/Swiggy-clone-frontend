@@ -23,8 +23,8 @@ const Category = () => {
         console.log(category.length);
         if(category.length - 8 == slide) return false;
         setSlide(slide + 4);
-
     }
+    
     const prevSlide = () => {
         if(slide == 0) return flase;
         setSlide(slide - 3);
@@ -54,7 +54,6 @@ const Category = () => {
                                 <img src={"https://localhost:5000/images/" + cat.image} alt="" />
                             </div>
                         )
-
                     })}
             </div>
             <hr className='my-4 border-[2px]'></hr>
